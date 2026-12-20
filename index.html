@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO Food 2026 - Hotel Seri Malaysia Kulim</title>
+<style>
+:root{--g:#00B050;--gd:#008a3e;--gl:#e6f7ed;--gm:#b9e6cc;--t:#1b2b22;--b:#cfe3d7}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 Arial,Helvetica,sans-serif;color:var(--t);background:#f3f8f5}
+header{background:var(--g);color:#fff;padding:8px 12px;display:flex;align-items:center;gap:10px}
+header img{height:46px;background:#fff;border-radius:6px;padding:2px}
+header b{font-size:16px;display:block}header small{opacity:.9}
+nav{display:flex;background:#fff;border-bottom:2px solid var(--g);position:sticky;top:0;z-index:5;overflow-x:auto}
+nav button{flex:1;min-width:110px;border:0;background:none;padding:12px 8px;font-weight:700;color:var(--gd);cursor:pointer;border-bottom:4px solid transparent}
+nav button.on{background:var(--gl);border-bottom-color:var(--g)}
+main{max-width:1000px;margin:0 auto;padding:12px}
+.v{display:none}.v.on{display:block}
+.card{background:#fff;border:1px solid var(--b);border-radius:10px;padding:12px;margin-bottom:12px}
+h3{margin:0 0 8px;color:var(--gd);font-size:16px}
+label{display:block;font-size:12px;font-weight:700;color:var(--gd);margin-bottom:8px}
+input,select,textarea{width:100%;padding:9px;border:1px solid #9ccbb0;border-radius:7px;font:inherit;background:#fff;margin-top:3px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+button.b{background:var(--g);color:#fff;border:0;border-radius:7px;padding:10px 14px;font-weight:700;cursor:pointer;font-size:14px}
+button.b.o{background:#fff;color:var(--gd);border:1px solid var(--g)}button.b.r{background:#c0392b}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.sw{position:relative}
+#sug{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--g);border-radius:7px;z-index:9;max-height:260px;overflow:auto;display:none;box-shadow:0 4px 14px #0003}
+#sug div{padding:9px;border-bottom:1px solid #eef5f0;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+#sug div:hover,#sug div.h{background:var(--gl)}#sug small{color:#777;white-space:nowrap}
+.tw{overflow-x:auto}
+table.l{width:100%;border-collapse:collapse;font-size:13px}
+table.l th{background:var(--g);color:#fff;padding:7px;text-align:left}
+table.l td{padding:7px;border-bottom:1px solid #e3efe8;vertical-align:middle}
+.ic{border:0;background:var(--gl);border-radius:6px;padding:6px 9px;cursor:pointer;margin-left:3px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chips button{border:1px solid var(--g);background:#fff;color:var(--gd);border-radius:18px;padding:7px 12px;font-weight:700;cursor:pointer}
+.chips button.on{background:var(--g);color:#fff}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1b2b22;color:#fff;padding:10px 16px;border-radius:8px;display:none;z-index:99;max-width:90%}
+dialog{border:2px solid var(--g);border-radius:12px;width:min(440px,92vw);padding:14px}
+dialog::backdrop{background:#0006}
+.pv{background:#dfe9e3;padding:8px;overflow:auto;border-radius:8px}
+.pvi{width:794px;background:#fff;padding:10mm;margin:0 auto;transform-origin:top left}
+.mut{color:#667;font-size:12px}
+</style></head><body>
+<header><img src="data:image/jpeg;base64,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" alt="logo"><div><b>HOTEL SERI MALAYSIA KULIM (293906-W)</b><small>PURCHASE ORDER FOOD 2026</small></div></header>
+<nav id="nav"><button data-v="kin" class="on">KEY-IN PO</button><button data-v="doc">PO &amp; SUMMARY</button><button data-v="dm">DATA MANAGEMENT</button></nav>
+<main>
+<!-- KEY-IN -->
+<section class="v on" id="kin">
+<div class="card"><h3>Maklumat Order</h3><div class="g">
+<label>Order Date<input type="date" id="od"></label>
+<label>Delivery Date<input type="date" id="dd"></label>
+<label>ML/PR No.<input id="ml" placeholder="cth: ML3539"></label></div>
+<div class="g"><label>REASON ORDER (SUM.DAY)<textarea id="rs" rows="2"></textarea></label>
+<label>ORDER BY (SUM.DAY)<textarea id="ob" rows="2" placeholder="cth: CHEF AZAM - KITCHEN"></textarea></label></div></div>
+<div class="card"><h3>Tambah Barang</h3>
+<label>Nama / Singkatan Barang<div class="sw"><input id="q" autocomplete="off" placeholder="Taip: Ajinomoto, S.Kopi, Beras..."><div id="sug"></div></div></label>
+<div class="g">
+<label>QTY<input type="number" id="qty" min="0" step="any" inputmode="decimal"></label>
+<label>UOM<select id="uom"></select></label>
+<label>Pembekal<select id="sup"></select></label>
+<label>Jabatan<select id="dept"><option>STORE</option><option>KITCHEN</option></select></label>
+<label>Delivery Date (item)<input type="date" id="ldd"></label></div>
+<div class="row"><button class="b" id="add">+ TAMBAH KE SENARAI</button><button class="b o" id="clr">Kosongkan Borang</button></div></div>
+<div class="card"><h3>Senarai Order (<span id="cnt">0</span>)</h3><div class="tw"><table class="l"><thead><tr><th>#</th><th>BARANG</th><th>QTY</th><th>UOM</th><th>DEPT</th><th>PEMBEKAL</th><th>DELIVERY</th><th></th></tr></thead><tbody id="ol"></tbody></table></div>
+<div class="row"><button class="b" id="gen">ORDER / JANA PO</button><button class="b r" id="clrl">Kosongkan Senarai</button></div></div>
+</section>
+<!-- DOC -->
+<section class="v" id="doc">
+<div class="card"><div class="chips" id="dchips"></div>
+<div class="row" style="margin:0 0 10px"><button class="b" id="pr">🖨 CETAK</button><button class="b" id="pdf">⬇ MUAT TURUN PDF</button><button class="b o" id="pdfall">⬇ PDF SEMUA</button></div>
+<div class="pv" id="pv"><div class="pvi" id="pvi"></div></div></div>
+</section>
+<!-- DATA MGMT -->
+<section class="v" id="dm">
+<div class="card"><div class="chips" id="dmt"><button data-t="items" class="on">A. BAHAN MENTAH</button><button data-t="sups">B. NAMA SUPPLIER</button><button data-t="uoms">C. JENIS KUANTITI (UOM)</button></div>
+<div id="dmb"></div></div>
+<div class="card"><h3>Cloud (Firebase)</h3><p class="mut" id="fbs">Status: Belum disambung</p>
+<label>Firebase Config (tampal daripada Firebase Console)<textarea id="fbc" rows="5" placeholder='apiKey: "...", authDomain: "...", projectId: "...", appId: "..."'></textarea></label>
+<div class="row"><button class="b" id="fbon">SAMBUNG</button><button class="b o" id="fbsync">SYNC SEKARANG</button><button class="b r" id="fboff">PUTUSKAN</button></div></div>
+<div class="card"><h3>Simpanan Data</h3><p class="mut">Semua perubahan disimpan automatik dalam Local Storage peranti ini. Senarai order &amp; PO sedia ada tidak terjejas oleh reset katalog.</p>
+<div class="row"><button class="b" id="bk">BACKUP DATA</button><button class="b o" id="rs2">RESTORE DATA</button><button class="b r" id="rst">RESET DATA ASAL EXCEL</button></div>
+<input type="file" id="fl" accept=".json,application/json" style="display:none"></div>
+</section>
+</main>
+<dialog id="dlg"><h3 id="dt"></h3><div id="db"></div><div class="row"><button class="b" id="dok" type="button">SIMPAN</button><button class="b o" id="dcx" type="button">Batal</button></div></dialog>
+<div id="toast"></div>
+<script>
+const LOGO="data:image/jpeg;base64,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";
+const LS='HSMK_PO2026_v1';
+const DEF_SUPS=[
+{id:'ATA',name:'ATA BP ENTERPRISE',ab:'ATA',sum:'ATA BP',reg:'',tel:'011-1104 0726',email:'hattafitri0602@gmail.com',note:'*MINTA INVOIS BERI SEHARI SELEPAS ORDER'},
+{id:'AYM+',name:'AYAMPLUS FOOD CORPORATION SDN BHD',ab:'AYM+',sum:'AYAMPLUS',reg:'',tel:'012-4231651',email:'ayamplusfc@gmail.com',note:'*PENGHANTARAN DARI PUKUL 7 PAGI HINGGA 7 MALAM SAHAJA'},
+{id:'BGS',name:'BGS TRADING SDN BHD',ab:'BGS',sum:'BGS',reg:'',tel:'04-3244030',email:'order.pg@bgstrading.com.my',note:''},
+{id:'KS ADV',name:'KS ADVANCE SOLUTION SDN BHD',ab:'KS ADV',sum:'KS ADVANCE',reg:'(1370844-M)',tel:'6011-55508835, 011-16598835',email:'',note:''},
+{id:'R.SEDAP',name:'ROTI SEDAP SDN BHD',ab:'R.SEDAP',sum:'ROTI SEDAP',reg:'',tel:'013-9855338',email:'',note:''},
+{id:'SUNWILL',name:'SUNWILL ENTERPRISE',ab:'SUNWILL',sum:'SUNWILL',reg:'',tel:'012-4286076',email:'snwlent@gmail.com',note:''},
+{id:'FDP',name:'FDP MARKETING',ab:'FDP',sum:'FDP MARKETING',reg:'',tel:'+60 12-281 8528',email:'',note:''}];
+const DEF_UOMS='BOX,BTL,CTN,GM,GUNI,IKAT,KG,NOS,PKT,TUB,PPN,BDL,ROLL,BAG,TIN,EKOR'.split(',');
+const RAW=[["ANGGUR HIJAU","ATA"],["ANGGUR MERAH","ATA"],["APPLE HIJAU","ATA"],["APPLE MERAH","ATA"],["BETIK MASAK","ATA"],["BETIK MUDA","ATA"],["BUAH DELIMA","ATA"],["BUAH NAGA","ATA"],["HONEYDEW","ATA"],["JAMBU","ATA"],["JAMBU BATU","ATA"],["KIWI HIJAU","ATA"],["MANGGA MASAK","ATA"],["MANGGA MUDA","ATA"],["KURMA SAFIA","ATA"],["LEMON","ATA"],["NENAS MASAK","ATA"],["NENAS MUDA","ATA"],["ORANGE","ATA"],["ORANGE PONKAM","ATA"],["PISANG","ATA"],["ROCKMELON","ATA"],["SENGKUANG","ATA"],["TEMBIKAI KUNING","ATA"],["TEMBIKAI MERAH","ATA"],["TEMBIKAI SUSU","ATA"],["BONELESS BREAST","AYM+"],["CHICKEN 16 PIECE CUT","AYM+"],["CHICKEN CHOP","AYM+"],["CHICKEN WHOLE","AYM+"],["CHICKEN WING 2KG PKT MERAH","AYM+"],["KAKI AYAM POTONG KUKU","AYM+"],["AUST LAMB SHOULDER SLICE 0.5 INCH","BGS"],["AAA LYCHEE IN TIN 565G","KS ADV"],["ADABI SUP BUNJUT 8G","KS ADV"],["AGAR - AGAR (1KG)","KS ADV"],["AJINOMOTO-1KG","KS ADV"],["ALAGAPPA PAPADOM 100G","KS ADV"],["ASAM BOI PUTEH 2KG","KS ADV"],["ASAM JAWA 1KG - GOLDEN JAWA","KS ADV"],["ASAM KEPING","KS ADV"],["AYAM BRAND WHOLE KERNEL CORN 425G","KS ADV"],["BABAS KARI DAGING 1KG","KS ADV"],["BABAS KARI IKAN 1KG","KS ADV"],["BABAS KURMA MIX 1KG","KS ADV"],["BABAS SERBUK CILI 1KG","KS ADV"],["BABAS SERBUK KASKAS 100G","KS ADV"],["BABAS SERBUK KUNYIT 1KG","KS ADV"],["BABAS SERBUK SUP 1KG","KS ADV"],["BABAS SOUP MIX 250G","KS ADV"],["BAWANG BESAR MERAH ( SAIZ SEDERHANA )","KS ADV"],["BAWANG GORENG 900G","KS ADV"],["BAWANG HOLLAND","KS ADV"],["BAWANG PUTIH KUPAS","KS ADV"],["BELACAN UDANG A1 BIRU 500G","KS ADV"],["BENDI","KS ADV"],["BERAS  JATI PADI GOLDSUPER SPESIAL","KS ADV"],["BERAS BASMATHI JATI 5KG","KS ADV"],["BERAS GOLDEN HARVET IMPORT 10KG","KS ADV"],["BUAH PELAGA MIWI","KS ADV"],["EMBORG BURGER SLICE 84'S WHITE","KS ADV"],["KINKO BERBOLA DAGING","KS ADV"],["BUTTERCUP DAIRY SPREAD 227G","KS ADV"],["BUNGA CENGKIH MIWI","KS ADV"],["BLACK FUNGUS MUSHROOM","KS ADV"],["BIJI JAGUNG SAHAJA","KS ADV"],["ENOKI MUSHROOM","KS ADV"],["ROMAINE LETTUCE","KS ADV"],["YOGURT ASLI","KS ADV"],["SET STEAMBOAT MUSHROOM","KS ADV"],["CHINESE CABBAGE","KS ADV"],["LEETUCE ICEBERG","KS ADV"],["NESTLE NEAPOLITAN 1.5L","KS ADV"],["DAUN PARSLEY FRESH","KS ADV"],["SHABU - SHABU BEEF ALLANA 200G","KS ADV"],["FIGO CHICKEN SLICE 500G","KS ADV"],["CHOCOLATE RICE RAINBOW","KS ADV"],["KETAM BUNGA","KS ADV"],["BETIK MASAK","KS ADV"],["ANGGUR HIJAU 500GM","KS ADV"],["ANGGUR MERAH 500GM","KS ADV"],["ARANG","KS ADV"],["BIJAN PUTIH","KS ADV"],["APPLE MERAH","KS ADV"],["APPLE HIJAU","KS ADV"],["LEMON","KS ADV"],["ORANGE","KS ADV"],["TEMBIKAI MERAH","KS ADV"],["BERAS JATI SUPER IMPORT 10KG","KS ADV"],["BERAS RAMBUTAN 10KG","KS ADV"],["BESTARI TEPUNG GORENG AY PEDAS 1KG","KS ADV"],["BESTARI TEPUNG GORENG AYAM ASLI","KS ADV"],["BIFFI CHICKEN NUGGET 1KG","KS ADV"],["BIHUN HARIMAU HIJAU","KS ADV"],["BIJI LADA HITAM","KS ADV"],["BIJI SAGU","KS ADV"],["BROCOLI","KS ADV"],["BUBUR CHA CHA","KS ADV"],["BUDU","KS ADV"],["BUNGA KANTAN","KS ADV"],["BUNGA KOBIS","KS ADV"],["BUNGA LAWANG","KS ADV"],["CAP DUA DAUN SERBUK KOPI KASAR 600G","KS ADV"],["CAPSICUM HIJAU","KS ADV"],["CAPSICUM MERAH","KS ADV"],["CARROT","KS ADV"],["CENDAWAN TIRAM","KS ADV"],["CENDOL","KS ADV"],["CHICKEN SLICE QL FIGO 500G","KS ADV"],["CHOC CHIP ( M ) COLATTA 1 KG","KS ADV"],["CILI BOH","KS ADV"],["CILI HIJAU BESAR","KS ADV"],["CILI MERAH BESAR","KS ADV"],["CILI PADI","KS ADV"],["CINCALOK ASLI MELAKA 250G","KS ADV"],["CINTA SARDIN 425G","KS ADV"],["AYAM BRAND SARDIN 425G","KS ADV"],["CLOROX TONG","KS ADV"],["COFFEEMATE CREAMER SACHET","KS ADV"],["DAGING 44 SILVERSIDE POTONG DADU 1 INCI","KS ADV"],["DAGING 66 TRIMMING POTONG DADU 1 INCI","KS ADV"],["DAIRY CHAMP SUSU CAIR 390G","KS ADV"],["DAIRY CHAMP SUSU PEKAT 500G","KS ADV"],["DAUN BAWANG","KS ADV"],["DAUN KESUM","KS ADV"],["DAUN KETUMBAR","KS ADV"],["DAUN KUCAI","KS ADV"],["DAUN KUNYIT","KS ADV"],["DAUN PUDINA","KS ADV"],["DAUN SELOM","KS ADV"],["DAUN SUP","KS ADV"],["DL MILK UHT FLCRM CBB 1 LT","KS ADV"],["DORY FISH","KS ADV"],["DOUBLE LION ANGGUR 495ML","KS ADV"],["DOUBLE LION KELADI 495ML","KS ADV"],["DOUBLE LION OREN 495ML","KS ADV"],["DOUBLE LION ROSE 495ML","KS ADV"],["DOUBLE LION SARSI 495ML","KS ADV"],["DOUBLE LION STRAWBERRY 495ML","KS ADV"],["DRINHO AIR SOYA 1LT","KS ADV"],["EAGLE SERBUK LADA HITAM 500G","KS ADV"],["ESB BUTTON MUSHROOM 425G","KS ADV"],["ESBERH HONEY 1KG","KS ADV"],["EVERYHOME STRAWBERRY JAM 3KG","KS ADV"],["F&N AIR SODA 1.5L X 12","KS ADV"],["FISH BALL 1 KG","KS ADV"],["FISH BALL 500G","KS ADV"],["FISH CAKE 1KG","KS ADV"],["FISH CAKE 500G","KS ADV"],["FLOOR CLEANER MUTIARA","KS ADV"],["GARAM HALUS","KS ADV"],["GULA MERAH 3.5KG +-","KS ADV"],["GULA PASIR","KS ADV"],["HALIA","KS ADV"],["HAPPY GRASS S.DADIH HONEY MELON","KS ADV"],["HAPPY GRASS S.DADIH MANGO 310G","KS ADV"],["HAPPY GRASS S.DADIH STRAWBERRY","KS ADV"],["HAPPY GRASS S.DADIH SWEET CORN 310G","KS ADV"],["HOBE RED BEANS 425G","KS ADV"],["IKAN BAWAL POTONG 100G","KS ADV"],["IKAN BILIS AAA","KS ADV"],["IKAN GELAMA MASIN","KS ADV"],["IKAN KEMBONG (6-8)","KS ADV"],["IKAN MASIN BULU AYAM","KS ADV"],["IKAN MASIN TENGGIRI","KS ADV"],["IKAN TENGGIRI","KS ADV"],["IKAN TENGGIRI MASAM","KS ADV"],["ISI IKAN JENAHAK","KS ADV"],["ISI KERANG","KS ADV"],["JAGUNG","KS ADV"],["JAGUNG SWEET CORN TIN 425G","KS ADV"],["JALEN KICAP MASIN 2L","KS ADV"],["JALEN SOS CILI 2.3KG","KS ADV"],["JALEN SOS KICAP MANIS 2 LTR","KS ADV"],["JALEN SOS KICAP PEKAT 2.5 KG","KS ADV"],["JALEN SOS PERISA TIRAM 2.3KG","KS ADV"],["JALEN SOS TOMATO 2.2KG","KS ADV"],["JAMBU BATU","KS ADV"],["MANGGA MUDA","KS ADV"],["JANTUNG PISANG","KS ADV"],["JATI PULUT SUSU  1KG","KS ADV"],["JWP KICAP SOTONG KERING 880G","KS ADV"],["KACANG BOTOL","KS ADV"],["KACANG DHAL","KS ADV"],["KACANG HIJAU","KS ADV"],["KACANG KUDA","KS ADV"],["KACANG MERAH BUBUR","KS ADV"],["KACANG PANJANG","KS ADV"],["KACANG TANAH","KS ADV"],["KACANG TANAH HANCUR","KS ADV"],["KACANG TUMBUK","KS ADV"],["KAILAN","KS ADV"],["KANGKUNG","KS ADV"],["KARA SANTAN 1LITER","KS ADV"],["KELLOGGS CORN FLAKES 275G","KS ADV"],["KERISIK 1KG","KS ADV"],["KEROPOK IKAN KIAN KUANG 300GM","KS ADV"],["KEROPOK MONI","KS ADV"],["KERRY NACHO CHEESE 500G","KS ADV"],["KICAP SOTONG 880G","KS ADV"],["KIMBALL FETTUCCINE PASTA 400G","KS ADV"],["KIMBALL TOMATO PUREE  300G","KS ADV"],["KING LONGAN IN SYRUP 565G","KS ADV"],["KINGS BICARBONATE 120G","KS ADV"],["KISMIS","KS ADV"],["KNORR CARBONARA SAUCE MIX 750G","KS ADV"],["KNORR DEMI GLACE BROWN SAUCE MIX 1KG","KS ADV"],["KNORR LIME FLAVOURED POWDER","KS ADV"],["KOBIS BULAT","KS ADV"],["KOEY TEOW - IPOH","KS ADV"],["SUHUN","KS ADV"],["KULIT KAYU MANIS","KS ADV"],["KULIT POPIA","KS ADV"],["KUNYIT HIDUP","KS ADV"],["LABU KUNING","KS ADV"],["LADAMAS LADA HITAM KASAR 1KG","KS ADV"],["LAKSA","KS ADV"],["LAMB SHOULDER SLICE  0.5 INCI","KS ADV"],["LAPAN LAPAN LAPAN SERBUK TEH 1KG","KS ADV"],["LC MAYO MAGIC 3L","KS ADV"],["LC TARTAR SAUCE 3L","KS ADV"],["LC THOUSAND ISLAND GRESSING 3 LTR","KS ADV"],["LENGKUAS","KS ADV"],["LIMAU KASTURI (BUAH)","KS ADV"],["LOBAK MASIN","KS ADV"],["MAGGI PATI AYAM 1KG","KS ADV"],["MAGGI SERBUK MUSHROOM SOUP 1KG","KS ADV"],["MARIGOLD SUSU CAIR 390G","KS ADV"],["MARIGOLD SUSU PEKAT 500G","KS ADV"],["MAURIPAN YIS 11G X 20 PKT","KS ADV"],["MD ARMIYA BEBOLA DAGING","KS ADV"],["MEE KUNING - IPOH","KS ADV"],["MEE VITS - 700GM 6PKT","KS ADV"],["MENTOS 330 PCS","KS ADV"],["MILO 1KG","KS ADV"],["MILO SERBUK 3.5KG","KS ADV"],["MINYAK MASAK 5KG","KS ADV"],["MIWI BAY LEAVE 20G","KS ADV"],["MIWI BELACAN 230G","KS ADV"],["MIWI BUNGA LAWANG 500G","KS ADV"],["MIWI CHILI FLAKES 500G","KS ADV"],["MIWI GARLIC POWDER 120G","KS ADV"],["MIWI KAYU MANIS 500GM","KS ADV"],["MIWI KUAH ROJAK 2.8KG","KS ADV"],["MIWI LADA HITAM (SARAWAK) 500G","KS ADV"],["MIWI MIXED HERBS (DAUN) 500G","KS ADV"],["MIWI-ROSEMARY 60G","KS ADV"],["MIX VEGE","KS ADV"],["MTK BIJI GANDOM (WHEAT GRAIN) 500G","KS ADV"],["MTK S.LADA HITAM KASAR (COARSE) 1KG","KS ADV"],["MTK SERBUK JINTAN MANIS 500G","KS ADV"],["MTK SERBUK JINTAN PUTIH 500G","KS ADV"],["MTK SERBUK KAS KAS 100G","KS ADV"],["MTK SERBUK KETUMBAR 500G","KS ADV"],["MUTTON POTONG DADU 1 INCI","KS ADV"],["NENAS MUDA","KS ADV"],["NESCAFE CLASSIC 500G","KS ADV"],["NESCAFE SACHET","KS ADV"],["NESTLE CHOCOLATE 6L","KS ADV"],["NESTLE KOKO KRUNCH ECONOPACK 450G","KS ADV"],["NONA SESAME OIL 140ML","KS ADV"],["NUTRIFISH CHICKEN SANDWISH HAM 500G","KS ADV"],["PAK CHOY","KS ADV"],["PAPADAM CHIPS 3KG  (PETAK)","KS ADV"],["PAPADOM 100GM","KS ADV"],["PAPADOM BULAT","KS ADV"],["PERUT LEMBU","KS ADV"],["PETOLA","KS ADV"],["PEWARNA HIJAU EPAL STAR BRAND","KS ADV"],["PEWARNA KUNING TELOR STAR BRAND","KS ADV"],["PEWARNA MERAH STAR BRAND","KS ADV"],["PEWARNA BIRU STAR BRAND","KS ADV"],["PH KICAP SOTONG 880G","KS ADV"],["PH PEWARNA 25ML","KS ADV"],["PH TEPUNG KASTARD 300G","KS ADV"],["PISANG EMAS","KS ADV"],["PLANTA PELANGI","KS ADV"],["PLUM SAUCE","KS ADV"],["PUCUK PAKU","KS ADV"],["PUCUK JANGGUS/GAJUS","KS ADV"],["PULUT HITAM BUBUR","KS ADV"],["PUTIK JAGUNG","KS ADV"],["QL IMITATION CRABSTICK 250G","KS ADV"],["RAMLY MINCED BEEF 800G","KS ADV"],["RASA ENAK KERISIK 1KG","KS ADV"],["RASAKU KERISIK 1KG","KS ADV"],["ROTI PITA KAWAN 300G 5 PCS","KS ADV"],["SABUN SERBUK 5KG","KS ADV"],["SAJIKU BAKING SODA 100G","KS ADV"],["SAJIKU KEROPOK IKAN 250G","KS ADV"],["SALAD SEGAR","KS ADV"],["SANTAN KARA 1L","KS ADV"],["SAWI","KS ADV"],["SEAMASTER 1.5L X 12 BTL","KS ADV"],["SENGKUANG","KS ADV"],["SERAI","KS ADV"],["SERBUK CHEESE","KS ADV"],["SERBUK CILI BABAS 250G","KS ADV"],["SERBUK DADIH ALL FLAVOUR","KS ADV"],["SERBUK LADA PUTIH - MIWI","KS ADV"],["SERBUK ROTI","KS ADV"],["SERI MAJU KEROPOK IKAN 230G","KS ADV"],["SIAKAP HITAM","KS ADV"],["SIAM AIR LIMAU - 1000ML","KS ADV"],["SINGA SERBUK LADA SULAH 500G","KS ADV"],["SOS IKAN SUREE","KS ADV"],["SOS PENCICAH (THAI SOS) 980G","KS ADV"],["SOTONG 20/40","KS ADV"],["SOTONG KEMBANG","KS ADV"],["SPAGHETTI KIMBALL","KS ADV"],["SPRITZER 600ML X 24 BTL","KS ADV"],["SUNLIGHT BOTOL","KS ADV"],["NESCAFE SACHET","KS ADV"],["COFFEEMATE SACHET","KS ADV"],["TAUGE CLEAN - X MAU HITAM","KS ADV"],["TAUGUAH","KS ADV"],["TCBOY BAKED BEANS TOMATO SOS 425G","KS ADV"],["TAUHU KERING / GORENG","KS ADV"],["TAUHU TELUR HALAL","KS ADV"],["TELUR  AYAM","KS ADV"],["TELUR 30PCS/PAPAN+DELIVER","KS ADV"],["TELUR B + DELIVERY (30 PCS)","KS ADV"],["TELUR MASIN","KS ADV"],["TEMBIKAI MERAH","KS ADV"],["TEPUNG BERAS  1KG","KS ADV"],["TEPUNG GANDUM ROSE 850G","KS ADV"],["TEPUNG JAGUNG 1KG","KS ADV"],["TEPUNG PULUT","KS ADV"],["TERUNG PANJANG","KS ADV"],["TIMUN LOCAL","KS ADV"],["TOMATO","KS ADV"],["TOMATO CHERRY","KS ADV"],["TOMYAM MAEPRANOM 3KG","KS ADV"],["TUNA TIN","KS ADV"],["UBI KELEDEK","KS ADV"],["UBI KENTANG CHINA GUNI","KS ADV"],["UDANG 31/40","KS ADV"],["UDANG KERING","KS ADV"],["VIT'S ECONOMY PACK INT MEE 840G","KS ADV"],["ROTI PUTIH","R.SEDAP"],["KEK PISANG","R.SEDAP"],["SWISSROLL CHOCOLATE","R.SEDAP"],["SWISSROLL STRAWBERRY","R.SEDAP"],["SWISSROLL PANDAN","R.SEDAP"],["ROTI JOHN 3PCS","R.SEDAP"],["KEK BUAH","R.SEDAP"],["KEK BULAT MARBLE","R.SEDAP"],["BAHULU","R.SEDAP"],["CHICKEN FRANKFURTER","SUNWILL"],["CHICKEN NUGGET","SUNWILL"],["CURRY SAMOSA","SUNWILL"],["DORY FISH","SUNWILL"],["FRENCHFRIES - CRINGKLES CUT","SUNWILL"],["FRENCHFRIES - SHOESTRING","SUNWILL"],["FRIED WANTAN","SUNWILL"],["MINI PAU PANDAN KAYA","SUNWILL"],["MINI PAU RED BEAN","SUNWILL"],["MINI POTATO CURRY PUFFS","SUNWILL"],["MINYAK MASAK  5KG","SUNWILL"],["MNI PAU PANDAN LOTUS","SUNWILL"],["WEDGES","SUNWILL"],["FRENCHFRIES - STRAIGHT CUT","SUNWILL"],["SPRING ROLL","SUNWILL"],["STEAMBOAT PACK","SUNWILL"],["MANTOU ORI","SUNWILL"]].concat([['ORANGE JUICE','FDP'],['WHOLE LAMB','BGS']]);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const NEWSUP=DEF_SUPS[6],NEWITEMS=[['ORANGE JUICE','FDP'],['WHOLE LAMB','BGS']];
+function migrate(o){if(o.mig)return o;if(!o.sups.some(s=>s.id=='FDP'||s.ab=='FDP'))o.sups.push(clone(NEWSUP));
+NEWITEMS.forEach((r,i)=>{if(!o.items.some(x=>x.name.trim().toUpperCase()==r[0]&&x.sup==r[1]))o.items.push({id:'m'+Date.now()+i,name:r[0],sup:r[1]})});o.mig=1;return o}
+const defCat=()=>({mig:1,sups:clone(DEF_SUPS),uoms:DEF_UOMS.slice(),items:RAW.map((r,i)=>({id:'i'+i,name:r[0].toUpperCase(),sup:r[1]}))});
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+let S,storeOK=true;
+function load(){try{const r=localStorage.getItem(LS);if(r){const o=JSON.parse(r);if(o&&o.sups&&o.uoms&&o.items){o.lines=o.lines||[];o.hdr=o.hdr||{};o.reason=o.reason||'';o.orderBy=o.orderBy||'';return migrate(o)}}}catch(e){storeOK=false}
+const t=new Date(),n=new Date(t.getTime()+864e5);return Object.assign(defCat(),{hdr:{od:iso(t),dd:iso(n),ml:''},lines:[],reason:'',orderBy:''})}
+function save(nt){if(!nt)S.ts=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){storeOK=false;toast('Amaran: Local Storage tidak tersedia - data tidak disimpan!')}if(window.fbPush)fbPush()}
+S=load();save(1);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtD=i=>i?i.split('-').reverse().join('/'):'';
+const DAYS=['AHAD','ISNIN','SELASA','RABU','KHAMIS','JUMAAT','SABTU'],MON=['JANUARI','FEBRUARI','MAC','APRIL','MEI','JUN','JULAI','OGOS','SEPTEMBER','OKTOBER','NOVEMBER','DISEMBER'];
+const fullD=i=>{if(!i)return'';const d=new Date(i+'T00:00:00');return DAYS[d.getDay()]+', '+d.getDate()+' '+MON[d.getMonth()]+' '+d.getFullYear()};
+let tt;function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',3200)}
+const supOf=l=>S.sups.find(s=>s.id==l.sid)||l.sn;
+const nmOf=l=>{const it=l.iid&&S.items.find(i=>i.id==l.iid);return it?it.name:l.name};
+const norm=s=>String(s).toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim();
+/* ---------- NAV ---------- */
+let curV='kin';
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{curV=b.dataset.v;document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x==b));document.querySelectorAll('.v').forEach(v=>v.classList.toggle('on',v.id==curV));render();scrollTo(0,0)});
+/* ---------- KEY-IN ---------- */
+let cur=null,hi=-1;
+function search(q){const tk=norm(q).split(' ').filter(Boolean);if(!tk.length)return[];
+const r=[];for(const it of S.items){const n=norm(it.name),w=n.split(' ');let sc=0,ok=true;
+for(const t of tk){if(w.some(x=>x.startsWith(t)))sc+=2;else if(t.length>=3&&n.includes(t))sc+=1;else{ok=false;break}}
+if(ok){if(n.startsWith(tk[0]))sc+=3;r.push([sc,it])}}
+return r.sort((a,b)=>b[0]-a[0]||a[1].name.localeCompare(b[1].name)).slice(0,10).map(x=>x[1])}
+function showSug(){const q=$('q').value,r=search(q),s=$('sug');cur=null;hi=-1;
+if(!r.length){s.style.display='none';return}
+s.innerHTML=r.map((it,i)=>{const sp=S.sups.find(x=>x.id==it.sup);return`<div data-i="${esc(it.id)}"><span>${esc(it.name)}</span><small>${esc(sp?sp.ab:'')}</small></div>`}).join('');
+s.style.display='block';s.querySelectorAll('div').forEach(d=>d.onmousedown=e=>{e.preventDefault();pick(d.dataset.i)})}
+function pick(id){const it=S.items.find(i=>i.id==id);if(!it)return;cur=it.id;$('q').value=it.name;$('sug').style.display='none';if(S.sups.some(s=>s.id==it.sup))$('sup').value=it.sup;$('qty').focus()}
+$('q').oninput=showSug;
+$('q').onkeydown=e=>{const d=[...$('sug').children];if(!d.length)return;
+if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();hi=(hi+(e.key=='ArrowDown'?1:-1)+d.length)%d.length;d.forEach((x,i)=>x.classList.toggle('h',i==hi))}
+else if(e.key=='Enter'){e.preventDefault();pick(d[Math.max(hi,0)].dataset.i)}};
+$('q').onblur=()=>setTimeout(()=>$('sug').style.display='none',150);
+['od','dd','ml'].forEach(k=>$(k).onchange=$(k).oninput=()=>{S.hdr[k]=$(k).value;if(k=='dd')$('ldd').value=$(k).value;save()});
+$('rs').oninput=()=>{S.reason=$('rs').value;save()};$('ob').oninput=()=>{S.orderBy=$('ob').value;save()};
+let editId=null;
+function addLine(){let name=$('q').value.trim().toUpperCase();if(!name)return toast('Sila isi nama barang');
+const qty=parseFloat($('qty').value);if(!(qty>0))return toast('Sila isi QTY');
+const sid=$('sup').value;if(!sid)return toast('Sila pilih pembekal');
+let it=cur&&S.items.find(i=>i.id==cur);if(!it)it=S.items.find(i=>norm(i.name)==norm(name));
+if(it)name=it.name;else toast('Barang tiada dalam DATA - ditambah sebagai teks bebas');
+S.lines.push({id:editId||'l'+Date.now(),iid:it?it.id:null,name,qty,uom:$('uom').value,sid,sn:clone(S.sups.find(s=>s.id==sid)),dept:$('dept').value,dd:$('ldd').value||S.hdr.dd});
+editId=null;save();clearForm();render();$('q').focus()}
+function clearForm(){$('q').value='';$('qty').value='';cur=null;editId=null;$('add').textContent='+ TAMBAH KE SENARAI'}
+$('add').onclick=addLine;$('clr').onclick=clearForm;
+$('qty').onkeydown=e=>{if(e.key=='Enter')addLine()};
+function fillSel(id,opts,keep){const s=$(id),v=keep!=null?keep:s.value;s.innerHTML=opts.map(o=>`<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');if(opts.some(o=>o[0]==v))s.value=v}
+function renderKin(){
+fillSel('uom',S.uoms.map(u=>[u,u]));
+fillSel('sup',S.sups.map(s=>[s.id,s.ab+' - '+s.name]));
+['od','dd','ml'].forEach(k=>{if(document.activeElement!=$(k))$(k).value=S.hdr[k]||''});
+if(!$('ldd').value)$('ldd').value=S.hdr.dd||'';
+$('rs').value=S.reason;$('ob').value=S.orderBy;
+$('cnt').textContent=S.lines.length;
+$('ol').innerHTML=S.lines.length?S.lines.map((l,i)=>{const sp=supOf(l);return`<tr><td>${i+1}</td><td>${esc(nmOf(l))}</td><td>${l.qty}</td><td>${esc(l.uom)}</td><td>${l.dept}</td><td>${esc(sp.ab)}</td><td>${fmtD(l.dd)}</td><td style="white-space:nowrap"><button class="ic" data-e="${l.id}">✎</button><button class="ic" data-d="${l.id}">✕</button></td></tr>`}).join(''):'<tr><td colspan="8" class="mut">Tiada item. Taip nama barang di atas.</td></tr>';
+$('ol').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{S.lines=S.lines.filter(l=>l.id!=b.dataset.d);save();render()});
+$('ol').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const l=S.lines.find(x=>x.id==b.dataset.e);S.lines=S.lines.filter(x=>x!=l);save();
+$('q').value=nmOf(l);cur=l.iid;$('qty').value=l.qty;if(!S.uoms.includes(l.uom)){S.uoms.push(l.uom);save();renderKin()}
+$('uom').value=l.uom;if(!S.sups.some(s=>s.id==l.sid)){S.sups.push(clone(l.sn));save();renderKin()}$('sup').value=l.sid;$('dept').value=l.dept;$('ldd').value=l.dd;editId=l.id;$('add').textContent='✔ SIMPAN PERUBAHAN';render();$('qty').focus();scrollTo(0,0)})}
+$('clrl').onclick=()=>{if(S.lines.length&&confirm('Kosongkan semua item dalam senarai order?')){S.lines=[];save();render()}};
+$('gen').onclick=()=>{if(!S.lines.length)return toast('Senarai order kosong');curDoc=null;document.querySelector('[data-v=doc]').click()};
+/* ---------- DOCUMENTS ---------- */
+const DOC_CSS=`.doc{font:12px/1.35 Arial,Helvetica,sans-serif;color:#111;width:100%}.doc table{width:100%;border-collapse:collapse}
+.doc .hd{display:flex;gap:12px;align-items:center;border-bottom:3px solid #00B050;padding-bottom:6px;margin-bottom:8px}.doc .hd img{height:70px}
+.doc .tt{font-size:24px;font-weight:700;color:#00B050;letter-spacing:1px}.doc .bar{background:#00B050;color:#fff;font-weight:700;text-align:center;padding:5px;font-size:13px;letter-spacing:1px}
+.doc td,.doc th{border:1px solid #00B050;padding:4px 6px;vertical-align:middle}.doc th{background:#00B050;color:#fff;font-size:11px}
+.doc .nb td{border:0;padding:2px 4px;vertical-align:top}.doc .c{text-align:center}.doc .gl{background:#e6f7ed;font-weight:700}
+.doc .bk td{height:19px}.doc tbody{page-break-inside:avoid}.doc tr{page-break-inside:avoid}.doc .ft{text-align:center;margin-top:14px;font-size:11px;color:#444}`;
+const st=document.createElement('style');st.textContent=DOC_CSS;document.head.appendChild(st);
+function nl(s){return esc(s).replace(/\n/g,'<br>')}
+function poHTML(sid){const ls=S.lines.filter(l=>l.sid==sid);const sp=S.sups.find(s=>s.id==sid)||(ls[0]&&ls[0].sn)||{name:'',tel:'',email:'',note:'',reg:''};
+const dds=[...new Set(ls.map(l=>l.dd).filter(Boolean))].sort().map(fmtD).join(', ');
+let rows=ls.map((l,i)=>`<tr><td class="c">${i+1}</td><td>${esc(nmOf(l))}</td><td class="c">${l.qty}</td><td class="c">${esc(l.uom)}</td></tr>`).join('');
+for(let i=ls.length;i<15;i++)rows+='<tr class="bk"><td></td><td></td><td></td><td></td></tr>';
+return`<div class="doc"><div class="hd"><img src="${LOGO}"><div><div class="tt">PURCHASE ORDER</div><b>HOTEL SERI MALAYSIA KULIM (293906-W)</b><br>DIMILIKI OLEH<br>RANGKAIAN HOTEL SERI MALAYSIA SDN BHD<br>199401008227 (293906-W)</div></div>
+<table class="nb" style="margin-bottom:8px"><tr><td style="width:55%"><b>TO:</b> ${esc(sp.name)} ${esc(sp.reg)}</td><td><b>Order Date :</b> ${fmtD(S.hdr.od)}</td></tr>
+<tr><td><b>TEL:</b> ${esc(sp.tel)}</td><td><b>Delivery Date :</b> ${dds}</td></tr>
+<tr><td><b>EMAIL:</b> ${esc(sp.email)}</td><td><b>ML/PR No :</b> ${esc(S.hdr.ml)}</td></tr></table>
+<div class="bar">PURCHASE ORDER</div>
+<table><thead><tr><th style="width:12%">ITEM CODE</th><th>DESCRIPTION</th><th style="width:12%">QTY</th><th style="width:14%">UOM</th></tr></thead><tbody>${rows}</tbody></table>
+<div style="margin-top:10px"><b>NOTES:</b><div style="margin:3px 0 0 40px">${nl(sp.note)}</div></div>
+<div class="ft">( PO MANUAL )</div></div>`}
+function sumHTML(){const ids=[...S.sups.map(s=>s.id)];S.lines.forEach(l=>{if(!ids.includes(l.sid))ids.push(l.sid)});
+let body='';
+for(const id of ids){const ls=S.lines.filter(l=>l.sid==id);if(!ls.length)continue;const sp=S.sups.find(s=>s.id==id)||ls[0].sn;
+const dds=[...new Set(ls.map(l=>l.dd).filter(Boolean))].sort().map(fmtD).join('<br>');
+body+='<tbody>'+ls.map((l,i)=>`<tr><td>${esc(nmOf(l))}</td><td class="c">${l.qty}</td><td class="c">${esc(l.uom)}</td><td class="c">${l.dept}</td>`+(i?'':`<td class="c gl" rowspan="${ls.length}">${esc(sp.sum||sp.ab)}</td><td class="c" rowspan="${ls.length}">${dds}</td><td rowspan="${ls.length}" style="min-width:70px"></td>`)+'</tr>').join('')+'</tbody>'}
+if(!body)body='<tbody><tr><td colspan="7" class="c">Tiada item</td></tr></tbody>';
+return`<div class="doc"><div class="hd" style="margin-bottom:6px"><img src="${LOGO}" style="height:52px"><div><div class="tt" style="font-size:20px">PURCHASE ORDER SUMMARY</div><b>HOTEL SERI MALAYSIA KULIM (293906-W)</b></div></div>
+<table style="margin-bottom:6px"><tr><td class="gl" style="width:17%">DAY &amp; DATE :</td><td>${fullD(S.hdr.od)}</td><td class="gl" style="width:12%">ML NO:</td><td style="width:20%">${esc(S.hdr.ml)}</td></tr></table>
+<table><thead><tr><th style="width:34%">ITEM DESCRIPTION</th><th style="width:7%">QTY</th><th style="width:8%">UOM</th><th style="width:10%">DEPT</th><th style="width:14%">SUPPLIER</th><th style="width:14%">DELIVERY DATE</th><th>SIGN &amp; NAME</th></tr></thead>${body}</table>
+<table style="margin-top:8px;page-break-inside:avoid"><tr><td class="gl" style="width:50%">REASON ORDER :</td><td class="gl">ORDER BY :</td></tr><tr><td style="height:60px;vertical-align:top">${nl(S.reason)}</td><td style="vertical-align:top">${nl(S.orderBy)}</td></tr></table></div>`}
+let curDoc=null;
+function docList(){const ids=[...S.sups.map(s=>s.id)];S.lines.forEach(l=>{if(!ids.includes(l.sid))ids.push(l.sid)});return ids.filter(id=>S.lines.some(l=>l.sid==id))}
+function curHTML(){return curDoc=='SUM'?sumHTML():poHTML(curDoc)}
+function curName(){if(curDoc=='SUM')return'PO_SUMMARY_SUM.DAY_'+(S.hdr.od||'')+'.pdf';const sp=S.sups.find(s=>s.id==curDoc)||S.lines.find(l=>l.sid==curDoc).sn;return'PO_'+sp.ab.replace(/[^A-Za-z0-9+.]/g,'_')+'_'+(S.hdr.od||'')+'.pdf'}
+function fit(){const p=$('pv'),w=p.clientWidth-16,z=Math.min(1,w/794);$('pvi').style.zoom=z}
+function renderDoc(){const ids=docList(),all=ids.concat(['SUM']);if(!all.includes(curDoc))curDoc=ids[0]||'SUM';
+$('dchips').innerHTML=all.map(id=>{const s=S.sups.find(x=>x.id==id),l=S.lines.find(x=>x.sid==id);const n=id=='SUM'?'SUM.DAY':(s?s.ab:l.sn.ab)+' ('+S.lines.filter(x=>x.sid==id).length+')';return`<button data-d="${esc(id)}" class="${id==curDoc?'on':''}">${esc(n)}</button>`}).join('');
+$('dchips').querySelectorAll('button').forEach(b=>b.onclick=()=>{curDoc=b.dataset.d;renderDoc()});
+$('pvi').innerHTML=curHTML();fit()}
+addEventListener('resize',fit);
+$('pr').onclick=()=>printHTML(curHTML());
+$('pdf').onclick=()=>savePDF(curDoc,curName());
+$('pdfall').onclick=async()=>{const keep=curDoc;for(const id of docList().concat(['SUM'])){curDoc=id;await savePDF(curDoc,curName());await new Promise(r=>setTimeout(r,600))}curDoc=keep};
+function printHTML(html){const f=document.createElement('iframe');f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';document.body.appendChild(f);const d=f.contentWindow.document;d.open();d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>PO</title><style>@page{size:A4;margin:10mm}body{margin:0}'+DOC_CSS+'</style></head><body>'+html+'</body></html>');d.close();setTimeout(()=>{f.contentWindow.focus();f.contentWindow.print();setTimeout(()=>f.remove(),60000)},500)}
+function loadLib(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+const GR=[0,176,80],LG=[230,247,237];
+function J(){return new window.jspdf.jsPDF({unit:'mm',format:'a4'})}
+function cell(d,x,y,w,h,t,o){o=o||{};d.setDrawColor(0,176,80);d.setLineWidth(.25);
+if(o.fill){d.setFillColor(o.fill[0],o.fill[1],o.fill[2]);d.rect(x,y,w,h,'FD')}else d.rect(x,y,w,h,'S');
+if(t==null||t==='')return;const s=o.s||9;d.setFont('helvetica',o.b?'bold':'normal');d.setFontSize(s);const c=o.c||[17,17,17];d.setTextColor(c[0],c[1],c[2]);
+const ln=d.splitTextToSize(String(t),w-3),lh=s*0.3528*1.25,y0=o.top?y+4:y+h/2-(ln.length-1)*lh/2,ce=o.a=='center';
+ln.forEach((q,i)=>d.text(q,ce?x+w/2:x+1.5,y0+i*lh,{align:ce?'center':'left',baseline:'middle'}))}
+function nlines(d,t,w,s){d.setFontSize(s||9);return d.splitTextToSize(String(t||''),w-3).length}
+function head(d,title,sz,sub){d.addImage(LOGO,'JPEG',10,10,22,17.8);d.setTextColor(0,176,80);d.setFont('helvetica','bold');d.setFontSize(sz);d.text(title,36,17);
+d.setTextColor(17,17,17);d.setFontSize(9);d.text('HOTEL SERI MALAYSIA KULIM (293906-W)',36,22.5);
+if(!sub){d.setFont('helvetica','normal');d.text('DIMILIKI OLEH',36,26.5);d.text('RANGKAIAN HOTEL SERI MALAYSIA SDN BHD',36,30.5);d.text('199401008227 (293906-W)',36,34.5)}
+d.setDrawColor(0,176,80);d.setLineWidth(.8);const ly=sub?27:38;d.line(10,ly,200,ly);return ly+4}
+function pdfPO(sid){const d=J(),ls=S.lines.filter(l=>l.sid==sid),sp=S.sups.find(s=>s.id==sid)||(ls[0]&&ls[0].sn)||{};
+const dds=[...new Set(ls.map(l=>l.dd).filter(Boolean))].sort().map(fmtD).join(', ');
+let y=head(d,'PURCHASE ORDER',20);
+[['TO:',(sp.name||'')+' '+(sp.reg||''),'Order Date :',fmtD(S.hdr.od)],['TEL:',sp.tel||'','Delivery Date :',dds],['EMAIL:',sp.email||'','ML/PR No :',S.hdr.ml||'']].forEach(r=>{
+d.setFontSize(9);d.setTextColor(17,17,17);d.setFont('helvetica','bold');d.text(r[0],10,y+3);d.text(r[2],115,y+3);d.setFont('helvetica','normal');
+d.text(d.splitTextToSize(r[1],88)[0]||'',24,y+3);d.text(d.splitTextToSize(r[3],55)[0]||'',145,y+3);y+=5});
+y+=2;d.setFillColor(0,176,80);d.rect(10,y,190,7,'F');d.setTextColor(255,255,255);d.setFont('helvetica','bold');d.setFontSize(10);d.text('PURCHASE ORDER',105,y+3.5,{align:'center',baseline:'middle'});y+=7;
+const W=[22,110,25,33];
+const th=()=>{let x=10;['ITEM CODE','DESCRIPTION','QTY','UOM'].forEach((t,i)=>{cell(d,x,y,W[i],7,t,{b:1,s:8,a:'center',fill:GR,c:[255,255,255]});x+=W[i]});y+=7};
+th();const tot=Math.max(15,ls.length);
+for(let i=0;i<tot;i++){const l=ls[i];const h=l?Math.max(8,nlines(d,nmOf(l),W[1])*4.2+3):8;
+if(y+h>262){d.addPage();y=12;th()}
+cell(d,10,y,W[0],h,l?i+1:'',{a:'center'});cell(d,32,y,W[1],h,l?nmOf(l):'');cell(d,142,y,W[2],h,l?l.qty:'',{a:'center'});cell(d,167,y,W[3],h,l?l.uom:'',{a:'center'});y+=h}
+if(y+30>285){d.addPage();y=12}
+y+=7;d.setTextColor(17,17,17);d.setFont('helvetica','bold');d.setFontSize(9);d.text('NOTES:',10,y);d.setFont('helvetica','normal');
+d.splitTextToSize(sp.note||'',150).forEach((q,i)=>d.text(q,24,y+5+i*4.5));
+d.setFontSize(8);d.setTextColor(68,68,68);d.text('( PO MANUAL )',105,y+22,{align:'center'});return d}
+function pdfSum(){const d=J();let y=head(d,'PURCHASE ORDER SUMMARY',16,true);
+cell(d,10,y,32,8,'DAY & DATE :',{b:1,fill:LG});cell(d,42,y,88,8,fullD(S.hdr.od));cell(d,130,y,24,8,'ML NO:',{b:1,fill:LG});cell(d,154,y,46,8,S.hdr.ml||'');y+=11;
+const W=[64,13,15,19,27,27,25];
+const th=()=>{let x=10;['ITEM DESCRIPTION','QTY','UOM','DEPT','SUPPLIER','DELIVERY DATE','SIGN & NAME'].forEach((t,i)=>{cell(d,x,y,W[i],7,t,{b:1,s:7.5,a:'center',fill:GR,c:[255,255,255]});x+=W[i]});y+=7};
+th();
+const ids=S.sups.map(s=>s.id);S.lines.forEach(l=>{if(!ids.includes(l.sid))ids.push(l.sid)});
+for(const id of ids){const ls=S.lines.filter(l=>l.sid==id);if(!ls.length)continue;const sp=S.sups.find(s=>s.id==id)||ls[0].sn;
+const dds=[...new Set(ls.map(l=>l.dd).filter(Boolean))].sort().map(fmtD).join('\n');let ss=y;
+const flush=()=>{const H=y-ss;if(H>0){cell(d,121,ss,27,H,sp.sum||sp.ab,{b:1,a:'center',fill:LG});cell(d,148,ss,27,H,dds,{a:'center'});cell(d,175,ss,25,H,'')}};
+for(const l of ls){const h=Math.max(8,nlines(d,nmOf(l),W[0])*4.2+3);
+if(y+h>268){flush();d.addPage();y=12;th();ss=y}
+cell(d,10,y,W[0],h,nmOf(l));cell(d,74,y,W[1],h,l.qty,{a:'center'});cell(d,87,y,W[2],h,l.uom,{a:'center'});cell(d,102,y,W[3],h,l.dept,{a:'center'});y+=h}
+flush()}
+if(y+38>285){d.addPage();y=12}
+y+=5;cell(d,10,y,95,7,'REASON ORDER :',{b:1,fill:LG});cell(d,105,y,95,7,'ORDER BY :',{b:1,fill:LG});
+cell(d,10,y+7,95,22,S.reason||'',{top:1});cell(d,105,y+7,95,22,S.orderBy||'',{top:1});return d}
+async function savePDF(id,name){try{await loadLib()}catch(e){toast('Pustaka PDF perlu internet. Guna CETAK > Simpan sebagai PDF.');return printHTML(id=='SUM'?sumHTML():poHTML(id))}
+try{(id=='SUM'?pdfSum():pdfPO(id)).save(name)}catch(e){console.error(e);toast('Gagal jana PDF - guna CETAK')}}
+/* ---------- DATA MANAGEMENT ---------- */
+let dmT='items',dmQ='',dmN=60;
+document.querySelectorAll('#dmt button').forEach(b=>b.onclick=()=>{dmT=b.dataset.t;dmQ='';dmN=60;document.querySelectorAll('#dmt button').forEach(x=>x.classList.toggle('on',x==b));renderDM()});
+const dlg=$('dlg');$('dcx').onclick=()=>dlg.close();
+function form(title,fields,vals,ok){$('dt').textContent=title;$('db').innerHTML=fields.map(f=>`<label>${f.l}`+(f.o?`<select data-k="${f.k}">${f.o.map(o=>`<option value="${esc(o[0])}" ${o[0]==vals[f.k]?'selected':''}>${esc(o[1])}</option>`).join('')}</select>`:`<input data-k="${f.k}" value="${esc(vals[f.k]||'')}">`)+'</label>').join('');
+$('dok').onclick=()=>{const v={};$('db').querySelectorAll('[data-k]').forEach(e=>v[e.dataset.k]=e.value.trim());const er=ok(v);if(er)return toast(er);save();dlg.close();render()};dlg.showModal()}
+const supOpts=()=>S.sups.map(s=>[s.id,s.ab+' - '+s.name]);
+function itemForm(it){form(it?'Edit Bahan Mentah':'Tambah Bahan Mentah',[{k:'name',l:'Nama Bahan Mentah'},{k:'sup',l:'Pembekal',o:supOpts()}],it||{sup:S.sups[0]&&S.sups[0].id},v=>{v.name=v.name.toUpperCase();if(!v.name)return'Nama diperlukan';
+if(S.items.some(i=>i!=it&&norm(i.name)==norm(v.name)&&i.sup==v.sup))return'Barang ini sudah ada untuk pembekal tersebut';
+if(it){it.name=v.name;it.sup=v.sup}else S.items.unshift({id:'i'+Date.now(),name:v.name,sup:v.sup})})}
+const SF=[{k:'name',l:'Nama Supplier'},{k:'ab',l:'Singkatan (cth: ATA)'},{k:'sum',l:'Nama Ringkas dalam SUM.DAY'},{k:'reg',l:'No. Pendaftaran (pilihan)'},{k:'tel',l:'TEL'},{k:'email',l:'EMAIL'},{k:'note',l:'NOTES pada PO (pilihan)'}];
+function supForm(sp){form(sp?'Edit Supplier':'Tambah Supplier',SF,sp||{},v=>{v.name=v.name.toUpperCase();v.ab=v.ab.toUpperCase();v.sum=(v.sum||v.ab).toUpperCase();if(!v.name||!v.ab)return'Nama & singkatan diperlukan';
+if(S.sups.some(s=>s!=sp&&(s.ab==v.ab||s.name==v.name)))return'Supplier / singkatan sudah wujud';
+if(sp)Object.assign(sp,v);else S.sups.push(Object.assign({id:'s'+Date.now()},v))})}
+function uomForm(u){form(u?'Edit UOM':'Tambah UOM',[{k:'u',l:'UOM'}],{u:u||''},v=>{v.u=v.u.toUpperCase();if(!v.u)return'UOM diperlukan';if(S.uoms.some(x=>x!=u&&x==v.u))return'UOM sudah wujud';
+if(u){S.uoms[S.uoms.indexOf(u)]=v.u;S.lines.forEach(l=>{if(l.uom==u)l.uom=v.u})}else S.uoms.push(v.u)})}
+function renderDM(){const b=$('dmb');
+if(dmT=='items'){const q=norm(dmQ),all=q?S.items.filter(i=>q.split(' ').every(t=>norm(i.name).includes(t))):S.items;
+b.innerHTML=`<div class="row" style="margin:0 0 8px"><input id="dq" placeholder="Cari bahan mentah..." value="${esc(dmQ)}" style="flex:1;margin:0"><button class="b" id="ad">+ TAMBAH</button></div><p class="mut">${all.length} barang</p><div class="tw"><table class="l"><tbody>${all.slice(0,dmN).map(i=>{const s=S.sups.find(x=>x.id==i.sup);return`<tr><td>${esc(i.name)}</td><td class="mut">${esc(s?s.ab:'-')}</td><td style="white-space:nowrap"><button class="ic" data-e="${i.id}">✎</button><button class="ic" data-x="${i.id}">✕</button></td></tr>`}).join('')}</tbody></table></div>${all.length>dmN?'<div class="row"><button class="b o" id="more">Tunjuk lagi</button></div>':''}`;
+$('dq').oninput=e=>{dmQ=e.target.value;dmN=60;const p=e.target.selectionStart;renderDM();$('dq').focus();$('dq').setSelectionRange(p,p)};
+$('ad').onclick=()=>itemForm();if($('more'))$('more').onclick=()=>{dmN+=100;renderDM()};
+b.querySelectorAll('[data-e]').forEach(x=>x.onclick=()=>itemForm(S.items.find(i=>i.id==x.dataset.e)));
+b.querySelectorAll('[data-x]').forEach(x=>x.onclick=()=>{const i=S.items.find(o=>o.id==x.dataset.x);if(confirm('Padam "'+i.name+'"?\nItem dalam senarai order sedia ada tidak terpadam.')){S.items=S.items.filter(o=>o!=i);save();render()}})}
+else if(dmT=='sups'){b.innerHTML=`<div class="row" style="margin:0 0 8px"><button class="b" id="ad">+ TAMBAH SUPPLIER</button></div><div class="tw"><table class="l"><tbody>${S.sups.map(s=>`<tr><td><b>${esc(s.name)}</b> <span class="mut">(${esc(s.ab)})</span><div class="mut">${esc(s.tel)} ${esc(s.email)}</div></td><td style="white-space:nowrap"><button class="ic" data-e="${esc(s.id)}">✎</button><button class="ic" data-x="${esc(s.id)}">✕</button></td></tr>`).join('')}</tbody></table></div>`;
+$('ad').onclick=()=>supForm();
+b.querySelectorAll('[data-e]').forEach(x=>x.onclick=()=>supForm(S.sups.find(s=>s.id==x.dataset.e)));
+b.querySelectorAll('[data-x]').forEach(x=>x.onclick=()=>{const s=S.sups.find(o=>o.id==x.dataset.x);if(confirm('Padam supplier "'+s.name+'"?\nPO dalam senarai order sedia ada kekal.')){S.sups=S.sups.filter(o=>o!=s);save();render()}})}
+else{b.innerHTML=`<div class="row" style="margin:0 0 8px"><button class="b" id="ad">+ TAMBAH UOM</button></div><div class="tw"><table class="l"><tbody>${S.uoms.map(u=>`<tr><td>${esc(u)}</td><td style="text-align:right"><button class="ic" data-e="${esc(u)}">✎</button><button class="ic" data-x="${esc(u)}">✕</button></td></tr>`).join('')}</tbody></table></div>`;
+$('ad').onclick=()=>uomForm();
+b.querySelectorAll('[data-e]').forEach(x=>x.onclick=()=>uomForm(x.dataset.e));
+b.querySelectorAll('[data-x]').forEach(x=>x.onclick=()=>{if(confirm('Padam UOM "'+x.dataset.x+'"?')){S.uoms=S.uoms.filter(o=>o!=x.dataset.x);save();render()}})}}
+/* backup / restore / reset */
+$('bk').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'HSMK_PO2026',ver:1,date:new Date().toISOString(),data:S},null,1)],{type:'application/json'}));a.download='HSMK_PO2026_backup_'+iso(new Date()).replace(/-/g,'')+'.json';document.body.appendChild(a);a.click();a.remove();toast('Backup dimuat turun')};
+$('rs2').onclick=()=>$('fl').click();
+$('fl').onchange=e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result),d=o.data||o;if(!Array.isArray(d.sups)||!Array.isArray(d.uoms)||!Array.isArray(d.items))throw 0;
+if(!confirm('Restore akan menggantikan semua data semasa dengan fail backup. Teruskan?'))return;
+S=Object.assign(defCat(),d);S.mig=d.mig;S=migrate(S);S.lines=d.lines||[];S.hdr=d.hdr||{od:iso(new Date()),dd:iso(new Date()),ml:''};S.reason=d.reason||'';S.orderBy=d.orderBy||'';save();render();toast('Restore berjaya')}catch(x){toast('Fail backup tidak sah')}};r.readAsText(f)};
+$('rst').onclick=()=>{if(confirm('RESET katalog (barang, supplier, UOM) kepada DATA asal Excel?\nPerubahan anda pada katalog akan hilang. Senarai order semasa KEKAL.')&&confirm('Pasti? Tindakan ini tidak boleh dibatalkan (buat Backup dahulu jika perlu).')){Object.assign(S,defCat());save();render();toast('Katalog dikembalikan kepada data asal')}};
+function render(){if(curV=='kin')renderKin();else if(curV=='doc')renderDoc();else renderDM()}
+/* ---------- CLOUD (FIREBASE) ---------- */
+const FB_CONFIG=null; /* boleh letak config Firebase di sini: {apiKey:"...",authDomain:"...",projectId:"...",appId:"..."} */
+var fbDoc=null,fbT=null,fbApply=false,fbSt='Belum disambung';
+var DEV=(function(){try{let d=localStorage.getItem('HSMK_DEV');if(!d){d='d'+Math.random().toString(36).slice(2);localStorage.setItem('HSMK_DEV',d)}return d}catch(e){return'd0'}})();
+function fbStatus(m){fbSt=m;const e=document.getElementById('fbs');if(e)e.textContent='Status: '+m}
+function fbCfg(){if(FB_CONFIG)return FB_CONFIG;try{return JSON.parse(localStorage.getItem('HSMK_FB_CFG'))}catch(e){return null}}
+function fbParse(t){const o={};String(t).replace(/(\w+)\s*["']?\s*:\s*["']([^"']*)["']/g,(m,k,v)=>{o[k]=v});return o.apiKey&&o.projectId?o:null}
+function loadScript(u){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>no(new Error('Pustaka Firebase tidak dapat dimuat. Buka app dalam Chrome (bukan penonton fail) atau hos di GitHub Pages, dan semak internet.'));document.head.appendChild(s)})}
+function applyRemote(r){fbApply=true;try{const o=JSON.parse(r.data);S=migrate(Object.assign(defCat(),o));S.ts=r.ts;try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}catch(e){}fbApply=false;render();toast('Data dikemas kini daripada cloud')}
+function fbPush(){if(!fbDoc||fbApply)return;clearTimeout(fbT);fbT=setTimeout(fbPushNow,900)}
+function fbPushNow(){if(!fbDoc)return Promise.resolve();if(!S.ts)S.ts=Date.now();return fbDoc.set({data:JSON.stringify(S),ts:S.ts,dev:DEV}).then(()=>fbStatus('Disambung - disimpan ke cloud '+new Date().toLocaleTimeString())).catch(e=>fbStatus('Gagal simpan: '+(e.message||e)))}
+async function fbStart(){const c=fbCfg();if(!c)return fbStatus('Belum disambung');
+try{fbStatus('Menyambung...');
+if(!window.firebase){const b='https://www.gstatic.com/firebasejs/10.12.2/firebase-';for(const n of ['app','auth','firestore'])await loadScript(b+n+'-compat.js')}
+if(!firebase.apps.length)firebase.initializeApp(c);
+await firebase.auth().signInAnonymously();
+fbDoc=firebase.firestore().collection('hsmk').doc('po2026');
+const sn=await fbDoc.get();
+if(sn.exists){const r=sn.data();
+if((r.ts||0)>(S.ts||0)){if(!S.ts&&!confirm('Data cloud wujud.\nOK = guna data cloud (data peranti ini diganti)\nBatal = hantar data peranti ini ke cloud'))await fbPushNow();else applyRemote(r)}
+else await fbPushNow()}else await fbPushNow();
+fbDoc.onSnapshot(s=>{const r=s.data();if(r&&r.dev!=DEV&&(r.ts||0)>(S.ts||0))applyRemote(r)});
+fbStatus('Disambung - data disegerakkan')}catch(e){fbDoc=null;fbStatus('Gagal: '+(e.message||e))}}
+
+$('fbon').onclick=()=>{const c=fbParse($('fbc').value);if(!c)return toast('Config tidak sah (perlu apiKey & projectId)');try{localStorage.setItem('HSMK_FB_CFG',JSON.stringify(c))}catch(e){}$('fbc').value='';fbStart()};
+$('fbsync').onclick=()=>fbDoc?fbPushNow().then(()=>toast('Disegerakkan')):toast('Belum disambung');
+$('fboff').onclick=()=>{if(confirm('Putuskan sambungan cloud? Data dalam peranti ini kekal.')){try{localStorage.removeItem('HSMK_FB_CFG')}catch(e){}location.reload()}};
+fbStatus(fbCfg()?'Menyambung...':'Belum disambung');if(fbCfg())fbStart();
+renderKin();
+if(!storeOK)toast('Amaran: Local Storage tidak tersedia pada pelayar ini');
+</script></body></html>
