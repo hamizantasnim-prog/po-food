@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ms"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PO Food 2026 - Hotel Seri Malaysia Kulim</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#00B050"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><title>PO Food 2026 - Hotel Seri Malaysia Kulim</title>
 <style>
 :root{--g:#00B050;--gd:#008a3e;--gl:#e6f7ed;--gm:#b9e6cc;--t:#1b2b22;--b:#cfe3d7}
 *{box-sizing:border-box}
@@ -326,5 +326,6 @@ $('fbsync').onclick=()=>fbDoc?fbPushNow().then(()=>toast('Disegerakkan')):toast(
 $('fboff').onclick=()=>{if(confirm('Putuskan sambungan cloud? Data dalam peranti ini kekal.')){try{localStorage.removeItem('HSMK_FB_CFG')}catch(e){}location.reload()}};
 fbStatus(fbCfg()?'Menyambung...':'Belum disambung');if(fbCfg())fbStart();
 renderKin();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 if(!storeOK)toast('Amaran: Local Storage tidak tersedia pada pelayar ini');
 </script></body></html>
