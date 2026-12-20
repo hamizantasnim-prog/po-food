@@ -11,22 +11,23 @@
  "lang": "ms",
  "icons": [
   {
-   "src": "icon-192.png",
+   "src": "icon-g192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-g512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-maskable-512.png",
+   "src": "icon-gmask512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "./?v=2"
 }
